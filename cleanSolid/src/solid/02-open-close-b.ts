@@ -9,7 +9,9 @@ export class TodoService {
     }
 
     async getTodoItems() {
-        const { data } = await this.http.get('https://jsonplaceholder.typicode.com/todos/');
+        const { data } = await this.http.get(
+            "https://jsonplaceholder.typicode.com/todos/",
+    );
         return data;
     }
 }
